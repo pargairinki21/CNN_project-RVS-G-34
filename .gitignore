@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Project artifacts (large / generated)
+outputs/
+# If you want to keep the folder but not files, remove the line above and use:
+# outputs/models/
+# outputs/plots/
+# outputs/report.txt
+
+# Datasets (optional: remove if you want to version data)
+data/
+
+# Model files
+*.h5
+*.keras
+*.tflite
+
+# Logs
+logs/
+
+venv310/
+
+venv310/
+outputs/
+data/
